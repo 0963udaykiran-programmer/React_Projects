@@ -1,0 +1,45 @@
+{
+  "users": [
+    {
+      "user_id": "uday",
+      "user_name": "kiran",
+      "password": "8373",
+      "email": "udayakiranachari@gmail.com",
+      "id": "v3clqu_1vs4"
+    },
+    {
+      "user_id": "0963uday",
+      "user_name": "udaykiran",
+      "password": "Uday*0963",
+      "email": "",
+      "id": "U4-OCq09t_U"
+    }
+  ],
+  "appointments": [
+    {
+      "title": "meeting client ",
+      "description": "Demo on react js class",
+      "date": "2026-04-10",
+      "id": "REQsMizpyUI"
+    },
+    {
+      "title": "Meething with Keerthi",
+      "description": "Please unblock me sorry my dear ",
+      "date": "2026-04-10",
+      "id": "wFpl_zvPwGc"
+    },
+    {
+      "title": "",
+      "description": "",
+      "date": "2026-04-10T05:27:30.662Z",
+      "id": "5pGtcyKvf9s"
+    },
+    {
+      "title": "",
+      "description": "",
+      "date": "2026-04-10T07:49:40.361Z",
+      "id": "wQIvz42EhWY"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
